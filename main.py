@@ -9,6 +9,7 @@ at grading time.
 
 import os
 
+# Second-pass note: the deadpan is the whole joke — the refactor is "small".
 LINE = (
     "refactor: small cleanup of one helper \u2014 214 files changed, "
     "0 tests broken, and I have never felt more alive"
